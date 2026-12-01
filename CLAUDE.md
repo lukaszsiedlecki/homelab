@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A homelab Kubernetes GitOps repository. ArgoCD watches this repo and automatically syncs changes to a Talos Linux cluster. There are no build steps — changes take effect when pushed to `main` and ArgoCD reconciles.
 
+This repo is **public** (portfolio). Home-network details (Omada snapshots, VLAN/ACL plans, MAC addresses, firewall rules) never go here; they belong in the private `~/repo/proxmox` repo.
+
 ## Applying changes manually
 
 ```bash
