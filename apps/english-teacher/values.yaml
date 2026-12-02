@@ -128,7 +128,7 @@ services:
           claimName: english-teacher-recordings
   - name: english-teacher-web
     image: english-teacher-web
-    tag: sha-bf2f1ba
+    tag: sha-f7256bf
     port: 8080
     servicePort: 80
     replicas: 1
